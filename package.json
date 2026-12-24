@@ -1,0 +1,52 @@
+{
+  "name": "@djong/orm",
+  "version": "0.1.0",
+  "description": "Zero-dependency ORM, fluent query builder, and transactional migration engine for Node.js 22+ (node:sqlite).",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "types/",
+    "README.md",
+    "README.id.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahabatservice/djong-orm.git"
+  },
+  "homepage": "https://github.com/sahabatservice/djong-orm#readme",
+  "bugs": {
+    "url": "https://github.com/sahabatservice/djong-orm/issues"
+  },
+  "author": "sahabatservice <sahabatservice@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "orm",
+    "sqlite",
+    "node-sqlite",
+    "query-builder",
+    "migrations",
+    "zero-dependency",
+    "nodejs",
+    "typescript",
+    "djong"
+  ],
+  "dependencies": {},
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
