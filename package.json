@@ -1,6 +1,6 @@
 {
   "name": "@djong/orm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency ORM, fluent query builder, and transactional migration engine for Node.js 22+ (node:sqlite).",
   "type": "module",
   "main": "./src/index.js",
